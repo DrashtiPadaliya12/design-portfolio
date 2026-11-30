@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drashti Padaliya · Graphic Design Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf6f0;--fg:#1b1722;--mut:#6d6678;--card:#fff;--line:#e6dfd4;--acc:#e8473f;--acc2:#6c4cf1;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0c14;--fg:#f4efe8;--mut:#9a93a8;--card:#181521;--line:#2a2536;--acc:#ff6b5e;--acc2:#9a85ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e0c14;--fg:#f4efe8;--mut:#9a93a8;--card:#181521;--line:#2a2536;--acc:#ff6b5e;--acc2:#9a85ff;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.6 "Space Grotesk",system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.logo{font-family:Fraunces,serif;font-size:20px;text-decoration:none}.logo b{color:var(--acc)}
+nav div a{margin-left:16px;font-size:14px;text-decoration:none;color:var(--mut)}
+.hero{padding:64px 0 40px}
+.tag{display:inline-block;padding:4px 12px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:var(--mut)}
+.hero h1{font-size:clamp(40px,10vw,84px);margin:18px 0}
+.hero h1 em{color:var(--acc);font-style:italic;font-weight:500}
+.hero p{max-width:520px;color:var(--mut);font-size:18px}
+.btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:99px;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:500;border:0;font:inherit;font-weight:500;cursor:pointer}
+.btn.o{background:none;color:var(--fg);border:1px solid var(--line)}
+section{padding:48px 0}
+h2{font-size:clamp(28px,6vw,42px);margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:22px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:20px}
+.filters button{white-space:nowrap;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--fg);font:inherit;font-size:14px;cursor:pointer}
+.filters button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;padding:0;color:inherit;font:inherit;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card svg{display:block;width:100%;height:auto}
+.card .i{padding:14px 16px}.card small{color:var(--acc);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11px}
+.card h3{font-size:20px;margin-top:2px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills span{padding:8px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:14px}
+.about{display:grid;gap:26px;grid-template-columns:1fr}
+@media(min-width:760px){.about{grid-template-columns:1fr 1fr}}
+.stats{display:flex;gap:28px;margin-top:18px}.stats b{display:block;font:600 34px Fraunces,serif;color:var(--acc)}
+footer{padding:56px 0 40px;text-align:center;border-top:1px solid var(--line)}
+footer h2{font-size:clamp(30px,7vw,54px)}
+#m{position:fixed;inset:0;background:rgba(10,8,16,.72);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+#m.on{display:flex}
+.box{background:var(--card);border-radius:22px;max-width:760px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr}
+@media(min-width:700px){.box{grid-template-columns:1fr 1fr}}
+.box .t{padding:24px}.box p{color:var(--mut);margin:10px 0}.box ul{margin:10px 0 18px 18px;color:var(--mut);font-size:14px}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.svc div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}.svc i{font-style:normal;font-size:28px}.svc h3{font-size:20px;margin:8px 0 4px}.svc p{color:var(--mut);font-size:14px}.steps{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}.steps span{flex:1 1 140px;padding:14px 16px;border-left:3px solid var(--acc);background:var(--card);border-radius:0 12px 12px 0;font-size:14px}.steps b{display:block;font-family:Fraunces,serif;color:var(--acc);font-size:22px}
+.toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:10px 18px;border-radius:99px;font-size:14px;opacity:0;transition:.3s;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#home">Drashti<b>.</b>design</a><div><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a><button id="th" aria-label="Toggle theme" style="margin-left:14px;background:none;border:0;font-size:16px;cursor:pointer">🌗</button></div></div></nav>
+
+<header class="hero wrap" id="home">
+<span class="tag">● Available for freelance &amp; internships</span>
+<h1>I design things that <em>feel</em> as good as they look.</h1>
+<p>Graphic designer crafting brand identities, posters and social visuals — bold colour, honest type, clear ideas.</p>
+<div class="btns"><a class="btn" href="#work">View my work</a><a class="btn o" href="#contact">Let’s talk</a></div>
+</header>
+
+<section class="wrap" id="work">
+<h2>Selected work</h2>
+<p class="sub">Tap any project to see the story behind it.</p>
+<div class="filters" id="f"></div>
+<div class="grid" id="g"></div>
+</section>
+
+<section class="wrap" id="services">
+<h2>What I do</h2>
+<p class="sub">From first sketch to final files.</p>
+<div class="svc">
+<div><i>🎯</i><h3>Brand identity</h3><p>Logos, colour palettes, type systems and brand guidelines.</p></div>
+<div><i>🖼️</i><h3>Posters &amp; print</h3><p>Event posters, flyers, brochures and book covers.</p></div>
+<div><i>📱</i><h3>Social media</h3><p>Carousels, stories and templates that keep a feed consistent.</p></div>
+<div><i>✏️</i><h3>Illustration</h3><p>Custom illustrations, stickers and festive greetings.</p></div>
+</div>
+<div class="steps"><span><b>01</b>Discover</span><span><b>02</b>Sketch</span><span><b>03</b>Design</span><span><b>04</b>Refine</span><span><b>05</b>Deliver</span></div>
+</section>
+
+<section class="wrap" id="about">
+<div class="about">
+<div><h2>About</h2><p class="sub">Designer with a developer’s eye for detail.</p>
+<p>I turn ideas into visuals that people remember. With a tech background (MCA) I understand how design lives on screens — so everything I make is clean, consistent and ready to ship.</p>
+<div class="stats"><div><b>9+</b>Projects</div><div><b>5</b>Disciplines</div><div><b>100%</b>Passion</div></div></div>
+<div><h2>Toolkit</h2><p class="sub">What I work with.</p>
+<div class="skills"><span>Adobe Illustrator</span><span>Photoshop</span><span>Figma</span><span>Canva</span><span>Typography</span><span>Colour theory</span><span>Layout</span><span>Logo design</span><span>Social media</span></div></div>
+</div>
+</section>
+
+<footer id="contact"><div class="wrap">
+<h2>Let’s make something <em style="color:var(--acc)">beautiful</em>.</h2>
+<p class="sub" style="margin-top:10px">Have a brand, poster or idea in mind? Say hello.</p>
+<div class="btns" style="justify-content:center">
+<a class="btn" href="mailto:drashtipadaliya2204@gmail.com">✉️ Email me</a>
+<button class="btn o" id="cp">Copy email</button>
+<a class="btn o" href="https://github.com/Drashtipadaliya">GitHub</a></div>
+<p class="sub" style="margin-top:34px;font-size:13px">© Drashti Padaliya</p>
+</div></footer>
+
+<div id="m"><div class="box" id="b"></div></div>
+<div class="toast" id="t">Email copied ✓</div>
+
+<script>
+var W=[
+{c:"Branding",n:"Lumi Café",y:"Brand identity",d:"A warm, modern identity for a neighbourhood café — a glowing sun mark, rounded type and a cream-and-coffee palette.",l:["Logo &amp; mark","Colour system","Menu &amp; cup design"],
+s:'<rect width="400" height="500" fill="#f3e3c8"/><circle cx="200" cy="210" r="110" fill="#e8473f"/><circle cx="200" cy="210" r="70" fill="#f3e3c8"/><circle cx="200" cy="210" r="34" fill="#f2a33a"/><text x="200" y="395" text-anchor="middle" font-family="Fraunces,serif" font-size="52" fill="#3b2418">Lumi</text><text x="200" y="430" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="16" letter-spacing="8" fill="#3b2418">CAFÉ</text>'},
+{c:"Poster",n:"Monsoon Fest",y:"Event poster",d:"A typographic poster for a rain-season music festival, layering oversized lettering with soft raindrop shapes.",l:["Poster A3","Typography-led","Print &amp; social cut-downs"],
+s:'<rect width="400" height="500" fill="#1d2b64"/><circle cx="300" cy="120" r="90" fill="#6c4cf1" opacity=".7"/><g fill="#8fd3ff" opacity=".8"><path d="M60 60q10 24 0 30q-10-6 0-30z"/><path d="M120 140q10 24 0 30q-10-6 0-30z"/><path d="M80 230q10 24 0 30q-10-6 0-30z"/><path d="M340 260q10 24 0 30q-10-6 0-30z"/></g><text x="30" y="330" font-family="Fraunces,serif" font-size="96" fill="#fff" font-style="italic">Mon</text><text x="30" y="410" font-family="Fraunces,serif" font-size="96" fill="#ff6b5e">soon</text><text x="32" y="450" font-family="Space Grotesk,sans-serif" font-size="15" letter-spacing="5" fill="#fff">MUSIC FEST · 12 JULY</text>'},
+{c:"Packaging",n:"Bloom Skincare",y:"Packaging design",d:"Minimal botanical packaging for a skincare line, using soft gradients and a hand-drawn leaf motif.",l:["Bottle &amp; box labels","Botanical illustration","Colour-coded range"],
+s:'<rect width="400" height="500" fill="#fbe4e1"/><rect x="135" y="130" width="130" height="270" rx="22" fill="#fff"/><rect x="165" y="90" width="70" height="46" rx="8" fill="#2f5d50"/><path d="M200 215q-42-34-22-70q40 6 22 70z" fill="#4f9a82"/><path d="M200 215q42-34 22-70q-40 6-22 70z" fill="#2f5d50"/><text x="200" y="285" text-anchor="middle" font-family="Fraunces,serif" font-size="34" fill="#2f5d50">Bloom</text><text x="200" y="312" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="10" letter-spacing="3" fill="#2f5d50">FACE SERUM</text><ellipse cx="200" cy="440" rx="110" ry="12" fill="#2f5d50" opacity=".12"/>'},
+{c:"Social",n:"Wanderly",y:"Social media set",d:"A travel-brand Instagram carousel with a consistent grid, bold quotes and a sunset gradient.",l:["10-slide carousel","Reusable templates","Story &amp; reel covers"],
+s:'<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a5a"/><stop offset="1" stop-color="#6c4cf1"/></linearGradient></defs><rect width="400" height="500" fill="url(#a)"/><circle cx="200" cy="270" r="70" fill="#ffe8a8"/><path d="M0 350q100-70 200-20t200-30v200H0z" fill="#2a1d5e"/><path d="M0 400q120-50 220-10t180-20v130H0z" fill="#150f35"/><text x="30" y="110" font-family="Fraunces,serif" font-size="54" fill="#fff" font-style="italic">Go where</text><text x="30" y="170" font-family="Fraunces,serif" font-size="54" fill="#fff">the road</text><text x="30" y="230" font-family="Fraunces,serif" font-size="54" fill="#fff">ends.</text>'},
+{c:"Poster",n:"Neon Beats",y:"Album cover",d:"Geometric album artwork with vibrating neon shapes that echo the rhythm of electronic music.",l:["Cover art 3000px","Vinyl layout","Streaming banner"],
+s:'<rect width="400" height="500" fill="#0b0b16"/><circle cx="200" cy="230" r="150" fill="none" stroke="#ff2e93" stroke-width="6"/><circle cx="200" cy="230" r="105" fill="none" stroke="#25d9ff" stroke-width="6"/><circle cx="200" cy="230" r="60" fill="none" stroke="#c6ff3d" stroke-width="6"/><rect x="170" y="200" width="60" height="60" fill="#ff2e93" transform="rotate(45 200 230)"/><text x="200" y="450" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="46" letter-spacing="6" fill="#fff">NEON BEATS</text>'},
+{c:"Branding",n:"Kala Studio",y:"Logo suite",d:"A flexible logo family for an art studio — one monogram, four colourways, built on a simple grid.",l:["Primary &amp; secondary marks","Brand guidelines","Stationery"],
+s:'<rect width="400" height="500" fill="#ece6ff"/><rect x="40" y="60" width="150" height="150" rx="28" fill="#6c4cf1"/><text x="115" y="160" text-anchor="middle" font-family="Fraunces,serif" font-size="90" fill="#fff">K</text><rect x="210" y="60" width="150" height="150" rx="75" fill="#1b1722"/><text x="285" y="160" text-anchor="middle" font-family="Fraunces,serif" font-size="90" fill="#f2a33a">K</text><rect x="40" y="230" width="150" height="150" fill="#e8473f"/><text x="115" y="330" text-anchor="middle" font-family="Fraunces,serif" font-size="90" fill="#fff" font-style="italic">K</text><rect x="210" y="230" width="150" height="150" rx="28" fill="#fff"/><text x="285" y="330" text-anchor="middle" font-family="Fraunces,serif" font-size="90" fill="#6c4cf1">K</text><text x="200" y="440" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="18" letter-spacing="8" fill="#1b1722">KALA STUDIO</text>'},
+{c:"Illustration",n:"Diwali Wishes",y:"Festive greeting",d:"A glowing diya illustration for a Diwali greeting card, using warm gold against a deep night sky.",l:["Vector illustration","Card &amp; story sizes","Gold foil-ready colours"],
+s:'<rect width="400" height="500" fill="#2a0e3a"/><g fill="#ffd36b"><circle cx="60" cy="70" r="3"/><circle cx="330" cy="110" r="4"/><circle cx="120" cy="160" r="2"/><circle cx="290" cy="50" r="2"/><circle cx="350" cy="200" r="3"/></g><circle cx="200" cy="250" r="120" fill="#ff9a3c" opacity=".18"/><path d="M200 170q-36 50 0 80q36-30 0-80z" fill="#ffb02e"/><path d="M200 200q-14 22 0 36q14-14 0-36z" fill="#fff3b0"/><path d="M95 275h210q-6 70-105 70t-105-70z" fill="#e8473f"/><rect x="95" y="268" width="210" height="12" rx="6" fill="#ffd36b"/><text x="200" y="420" text-anchor="middle" font-family="Fraunces,serif" font-size="40" fill="#ffd36b" font-style="italic">Happy Diwali</text>'},
+{c:"Print",n:"The Quiet Sea",y:"Book cover",d:"A calm, layered book cover for a coming-of-age novel, with waves built from simple overlapping shapes.",l:["Front, spine &amp; back","Typography pairing","Print-ready CMYK"],
+s:'<rect width="400" height="500" fill="#0f4c5c"/><circle cx="200" cy="150" r="60" fill="#f6c177"/><path d="M0 230q50-30 100 0t100 0t100 0t100 0v270H0z" fill="#2a7f8f"/><path d="M0 290q50-30 100 0t100 0t100 0t100 0v210H0z" fill="#1b6475"/><path d="M0 350q50-30 100 0t100 0t100 0t100 0v150H0z" fill="#0a3a47"/><text x="200" y="420" text-anchor="middle" font-family="Fraunces,serif" font-size="44" fill="#fff">The Quiet Sea</text><text x="200" y="452" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="13" letter-spacing="6" fill="#f6c177">A NOVEL</text>'},
+{c:"Illustration",n:"Chai Stickers",y:"Sticker pack",d:"A playful sticker pack celebrating everyday chai moments, with chunky outlines and warm colours.",l:["12 sticker designs","Transparent PNGs","Messaging app ready"],
+s:'<rect width="400" height="500" fill="#f6c453"/><path d="M150 120q-20-30 0-50M200 120q-20-30 0-50M250 120q-20-30 0-50" fill="none" stroke="#1b1722" stroke-width="8" stroke-linecap="round"/><path d="M110 170h180v70q0 70-90 70t-90-70z" fill="#fff" stroke="#1b1722" stroke-width="8"/><path d="M290 190h30q30 0 30 30t-30 30h-34" fill="none" stroke="#1b1722" stroke-width="8"/><path d="M118 190h164v44q0 54-82 54t-82-54z" fill="#c8782e"/><circle cx="170" cy="235" r="7" fill="#1b1722"/><circle cx="230" cy="235" r="7" fill="#1b1722"/><path d="M185 255q15 14 30 0" fill="none" stroke="#1b1722" stroke-width="6" stroke-linecap="round"/><text x="200" y="410" text-anchor="middle" font-family="Fraunces,serif" font-size="50" fill="#1b1722" font-style="italic">Chai time!</text>'}];
+var cats=["All"].concat(W.map(function(w){return w.c}).filter(function(c,i,a){return a.indexOf(c)==i}));
+var f=document.getElementById("f"),g=document.getElementById("g"),m=document.getElementById("m"),b=document.getElementById("b");
+function art(s){return '<svg viewBox="0 0 400 500">'+s+'</svg>'}
+function draw(c){g.innerHTML="";W.forEach(function(w,i){if(c!="All"&&w.c!=c)return;
+var e=document.createElement("button");e.className="card";e.innerHTML=art(w.s)+'<div class="i"><small>'+w.c+'</small><h3>'+w.n+'</h3></div>';
+e.onclick=function(){open_(i)};g.appendChild(e)})}
+function btns(c){f.innerHTML="";cats.forEach(function(k){var x=document.createElement("button");x.textContent=k;if(k==c)x.className="on";x.onclick=function(){btns(k);draw(k)};f.appendChild(x)})}
+function open_(i){var w=W[i];b.innerHTML=art(w.s)+'<div class="t"><small style="color:var(--acc);font-weight:700">'+w.y.toUpperCase()+'</small><h2>'+w.n+'</h2><p>'+w.d+'</p><ul>'+w.l.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul><button class="btn" id="x">Close</button></div>';
+m.classList.add("on");document.getElementById("x").onclick=close_}
+function close_(){m.classList.remove("on")}
+m.onclick=function(e){if(e.target==m)close_()};
+document.addEventListener("keydown",function(e){if(e.key=="Escape")close_()});
+document.getElementById("cp").onclick=function(){var t=document.getElementById("t");
+try{navigator.clipboard.writeText("drashtipadaliya2204@gmail.com")}catch(e){}
+t.classList.add("on");setTimeout(function(){t.classList.remove("on")},1800)};
+btns("All");draw("All");
+document.getElementById("th").onclick=function(){var d=document.documentElement,a=d.getAttribute("data-theme"),dk=a?a=="dark":matchMedia("(prefers-color-scheme:dark)").matches;d.setAttribute("data-theme",dk?"light":"dark")};
+</script>
+</body>
+</html>
