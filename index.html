@@ -38,7 +38,7 @@ h2{font-size:clamp(28px,6vw,42px);margin-bottom:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;padding:0;color:inherit;font:inherit;transition:transform .2s}
 .card:hover{transform:translateY(-4px)}
-.card svg{display:block;width:100%;height:auto}
+.stage{position:relative;padding:26px 24px;background:radial-gradient(circle at 30% 20%,#fff,#e6dff2 70%)}.stage svg{display:block;width:100%;height:auto;border-radius:4px;filter:drop-shadow(0 18px 14px rgba(20,10,40,.35)) drop-shadow(0 2px 2px rgba(0,0,0,.25))}.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
 .card .i{padding:14px 16px}.card small{color:var(--acc);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11px}
 .card h3{font-size:20px;margin-top:2px}
 .skills{display:flex;flex-wrap:wrap;gap:10px}
@@ -132,12 +132,12 @@ s:'<rect width="400" height="500" fill="#0f4c5c"/><circle cx="200" cy="150" r="6
 s:'<rect width="400" height="500" fill="#f6c453"/><path d="M150 120q-20-30 0-50M200 120q-20-30 0-50M250 120q-20-30 0-50" fill="none" stroke="#1b1722" stroke-width="8" stroke-linecap="round"/><path d="M110 170h180v70q0 70-90 70t-90-70z" fill="#fff" stroke="#1b1722" stroke-width="8"/><path d="M290 190h30q30 0 30 30t-30 30h-34" fill="none" stroke="#1b1722" stroke-width="8"/><path d="M118 190h164v44q0 54-82 54t-82-54z" fill="#c8782e"/><circle cx="170" cy="235" r="7" fill="#1b1722"/><circle cx="230" cy="235" r="7" fill="#1b1722"/><path d="M185 255q15 14 30 0" fill="none" stroke="#1b1722" stroke-width="6" stroke-linecap="round"/><text x="200" y="410" text-anchor="middle" font-family="Fraunces,serif" font-size="50" fill="#1b1722" font-style="italic">Chai time!</text>'}];
 var cats=["All"].concat(W.map(function(w){return w.c}).filter(function(c,i,a){return a.indexOf(c)==i}));
 var f=document.getElementById("f"),g=document.getElementById("g"),m=document.getElementById("m"),b=document.getElementById("b");
-function art(s){return '<svg viewBox="0 0 400 500">'+s+'</svg>'}
+function art(s,i){return '<div class="stage"><svg viewBox="0 0 400 500">'+s+'</svg><img src="images/work'+(i+1)+'.jpg" alt="" loading="lazy" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.src.replace(\'.jpg\',\'.png\')}else this.remove()"></div>'}
 function draw(c){g.innerHTML="";W.forEach(function(w,i){if(c!="All"&&w.c!=c)return;
-var e=document.createElement("button");e.className="card";e.innerHTML=art(w.s)+'<div class="i"><small>'+w.c+'</small><h3>'+w.n+'</h3></div>';
+var e=document.createElement("button");e.className="card";e.innerHTML=art(w.s,i)+'<div class="i"><small>'+w.c+'</small><h3>'+w.n+'</h3></div>';
 e.onclick=function(){open_(i)};g.appendChild(e)})}
 function btns(c){f.innerHTML="";cats.forEach(function(k){var x=document.createElement("button");x.textContent=k;if(k==c)x.className="on";x.onclick=function(){btns(k);draw(k)};f.appendChild(x)})}
-function open_(i){var w=W[i];b.innerHTML=art(w.s)+'<div class="t"><small style="color:var(--acc);font-weight:700">'+w.y.toUpperCase()+'</small><h2>'+w.n+'</h2><p>'+w.d+'</p><ul>'+w.l.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul><button class="btn" id="x">Close</button></div>';
+function open_(i){var w=W[i];b.innerHTML=art(w.s,i)+'<div class="t"><small style="color:var(--acc);font-weight:700">'+w.y.toUpperCase()+'</small><h2>'+w.n+'</h2><p>'+w.d+'</p><ul>'+w.l.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul><button class="btn" id="x">Close</button></div>';
 m.classList.add("on");document.getElementById("x").onclick=close_}
 function close_(){m.classList.remove("on")}
 m.onclick=function(e){if(e.target==m)close_()};
